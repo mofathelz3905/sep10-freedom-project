@@ -47,3 +47,5 @@ Topic: **Soccer**
 ## Part B: possible future technology
 * Using hardware to build a website
   * I used the Chromebook to work on a soccer website. I can edit the HTML in index.html, use CSS in style.css to change how the page looks, and then view the result in a browser. GitHub keeps the project files together, so I can return to them and make changes. This helped me understand how the computer, browser, and code work together to make a website.
+  *I use pick code that i do before to check if i make any mistakes in me css.
+  *I use the axemples that the teacher give to use to make me websites better and use all of my work that i do before to make my CSS better.
