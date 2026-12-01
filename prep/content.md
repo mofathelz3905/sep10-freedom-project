@@ -44,8 +44,16 @@ Topic: **Soccer**
   * I used a Chromebook to work on my project. I used its keyboard to type and edit code, and the screen to view my GitHub repository in Chrome. My repository shows files such as index.html and style.css. The Chromebook lets me write my website code and check the project online.
   * [My SEP10 Freedom Project repository with my project files:]<img width="4000" height="3000" alt="20261111_184802" src="https://github.com/user-attachments/assets/43fe1aa0-0cf0-4526-bda9-74a2d6ea2179" /> <img width="3708" height="3000" alt="20261111_185022" src="https://github.com/user-attachments/assets/13b0a1d7-b348-481b-84ca-9dac727bae1c" />
 
-## Part B: possible future technology
-* Using hardware to build a website
-  - I used the Chromebook to work on a soccer website. I can edit the HTML in index.html, use CSS in style.css to change how the page looks, and then view the result in a browser. GitHub keeps the project files together, so I can return to them and make changes. This helped me understand how the computer, browser, and code work together to make a website.
-  - I use pick code that i do before to check if i make any mistakes in my css.
-  - I use the examples that the teacher give to us to make my websites better and use all of my work that i do before to make my CSS better.
+## PART B: POSSIBLE FUTURE TECHNOLOGY
+
+### USING A CHROMEBOOK TO BUILD MY SOCCER WEBSITE
+
+I used a Chromebook to work on my soccer website. I edited the HTML in `index.html`, used CSS in `style.css` to change how the page looked, and viewed the result in a browser. GitHub kept my project files together so I could return to them and make changes. This helped me understand how a computer, browser, and code work together to create a website.
+
+### HOW MY WEBSITE COULD HELP SOCCER
+
+Ethan asked how my idea could contribute to advancements in soccer. My website could help by sharing information about soccer skills, training, rules, and players. In the future, I could add videos, match updates, or player statistics to help people learn more about the sport. This would make the website useful to players and fans, not just a place to read about soccer.
+
+### USING PREVIOUS WORK AND EXAMPLES
+
+I used code from my previous work to check for mistakes in my CSS. I also used examples from my teacher and ideas from my earlier projects to improve the design and add new information about soccer.
