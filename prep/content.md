@@ -52,8 +52,13 @@ I used a Chromebook to work on my soccer website. I edited the HTML in `index.ht
 
 ### HOW MY WEBSITE COULD HELP SOCCER
 
-Ethan asked how my idea could contribute to advancements in soccer. My website could help by sharing information about soccer skills, training, rules, and players. In the future, I could add videos, match updates, or player statistics to help people learn more about the sport. This would make the website useful to players and fans, not just a place to read about soccer.
+How my idea could contribute to advancements in soccer. My website could help by sharing information about soccer skills, training, rules, and players. In the future, I could add videos, match updates, or player statistics to help people learn more about the sport. This would make the website useful to players and fans, not just a place to read about soccer.
 
 ### USING PREVIOUS WORK AND EXAMPLES
 
 I used code from my previous work to check for mistakes in my CSS. I also used examples from my teacher and ideas from my earlier projects to improve the design and add new information about soccer.
+
+
+### How the soccer game uses technology.
+
+Soccer officials and referees use technology to monitor players for potential cheating and to verify the goals they score. Furthermore, technology is employed to broadcast matches to the audience. These tools help both players and fans stay fully informed about everything related to soccer.
