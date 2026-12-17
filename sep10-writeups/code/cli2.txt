@@ -1,0 +1,111 @@
+how to make folders 
+
+/root # pwd
+/root
+/root # mkdir nyc
+/root # mkdir nyc/brooklyn
+/root # mkdir nyc/manhattan
+/root # mkdir nyc/queens
+/root # mkdir nyc/staten-island
+/root # mkdir nyc/the-bronx
+/root # mkdir nyc/brooklyn/bay-ridge
+/root # mkdir nyc/brooklyn/sunset-park
+/root # mkdir nyc/brooklyn/bay-ridge/fort-hamilton
+/root # mkdir nyc/brooklyn/bay-ridge/hstat
+/root # mkdir nyc/staten-island/sith
+
+
+how to go to the folders 
+
+cd /root/nyc
+cd /root/nyc/brooklyn
+cd /root/nyc/manhattan
+cd /root/nyc/queens
+cd /root/nyc/staten-island
+cd /root/nyc/the-bronx
+cd /root/nyc/brooklyn/bay-ridge
+cd /root/nyc/brooklyn/sunset-park
+cd /root/nyc/brooklyn/bay-ridge/fort-hamilton
+cd /root/nyc/brooklyn/bay-ridge/hstat
+cd /root/nyc/staten-island/sith
+
+
+
+how to delete the folders 
+
+rmdir /root/nyc/brooklyn/bay-ridge/fort-hamilton
+rmdir /root/nyc/brooklyn/bay-ridge/hstat
+rmdir /root/nyc/brooklyn/bay-ridge
+rmdir /root/nyc/brooklyn/sunset-park
+rmdir /root/nyc/brooklyn
+rmdir /root/nyc/manhattan
+rmdir /root/nyc/queens
+rmdir /root/nyc/staten-island/sith
+rmdir /root/nyc/staten-island
+rmdir /root/nyc/the-bronx
+rmdir /root/nyc
+
+how to make files 
+
+/ # touch file1.md
+/ # touch file2.md
+/ # touch file3.md
+/ # touch file4.md
+/ # touch file5.md
+
+
+
+how to move the folders 
+
+/root/nyc # mv queens manhattan
+/root/nyc # mv manhattan brooklyn
+/root/nyc # mv the-bronx staten-island
+/root/nyc # mv staten-island queens
+/root/nyc # mv brooklyn the-bronx
+
+
+
+how to rename the folders 
+
+/root/nyc # mv queens queens-borough
+/root/nyc # mv manhattan manhattan-borough
+/root/nyc # mv brooklyn brooklyn-borough
+/root/nyc # mv staten-island staten-island-borough
+/root/nyc # mv the-bronx bronx
+
+
+how to check if you make the folders
+
+/root # ls /root
+/root # ls /root/nyc
+/root # ls /root/nyc/brooklyn
+/root # ls /root/nyc/manhattan
+/root # ls /root/nyc/queens
+/root # ls /root/nyc/staten-island
+/root # ls /root/nyc/the-bronx
+/root # ls /root/nyc/brooklyn/bay-ridge
+/root # ls /root/nyc/brooklyn/bay-ridge/fort-hamilton
+/root # ls /root/nyc/brooklyn/bay-ridge/hstat
+/root # ls /root/nyc/staten-island/sith
+
+
+how to remove the folders 
+
+
+/root/nyc # rmdir queens
+/root/nyc # rmdir manhattan
+/root/nyc # rmdir brooklyn/bay-ridge/fort-hamilton
+/root/nyc # rmdir brooklyn/bay-ridge/hstat
+/root/nyc # rmdir brooklyn/bay-ridge
+/root/nyc # rmdir staten-island/sith
+
+
+
+
+how to remove files
+
+/root/nyc # rm file1
+/root/nyc # rm file2
+/root/nyc # rm file3
+/root/nyc # rm file4
+
